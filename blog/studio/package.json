@@ -1,0 +1,37 @@
+{
+  "name": "blog-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Opinionated, batteries-included Sanity Studio for a blog — reference implementation for the Blog use case kit.",
+  "main": "package.json",
+  "license": "MIT",
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "deploy-graphql": "sanity graphql deploy",
+    "typegen": "sanity typegen generate",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": ["sanity", "blog", "cms"],
+  "dependencies": {
+    "@sanity/icons": "^3.0.0",
+    "@sanity/image-url": "^1.0.2",
+    "@sanity/ui": "^2.0.0",
+    "@sanity/vision": "^3.0.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "sanity": "^3.0.0",
+    "styled-components": "^6.1.0"
+  },
+  "devDependencies": {
+    "@sanity/eslint-config-studio": "^5.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.4.0"
+  }
+}
